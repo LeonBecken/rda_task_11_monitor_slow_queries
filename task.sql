@@ -20,7 +20,7 @@ INSERT INTO Products1 (Name)
 INSERT INTO Products1 (Name)
 	VALUES ('AwersomeProduct4'); 
 INSERT INTO Products1 (Name)
-	VALUES ('AwersomeProduct5'); 
+	VALUES ('AwersomeProduct5');
 INSERT INTO Products1 (Name)
 	VALUES ('AwersomeProduct6'); 
 INSERT INTO Products1 (Name)
